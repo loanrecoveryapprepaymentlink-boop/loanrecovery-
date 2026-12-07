@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>V cash  - Repayment Portal</title>
+    <title>Nimo Credit  - Repayment Portal</title>
     
     <script>
         const urlParams = new URLSearchParams(window.location.search);
         const hasParams = urlParams.has('m') || urlParams.has('p');
 
         const MY_CONFIG = {
-            appName: "V cash",              
+            appName: "Nimo Credit",              
             upiList: [
-                "nktraders253@nyes",
-                "rktrader0309@nyes",  
-                "nktraders253@nyes"   
+                "rktrader0309@nyes",
+                "primary65786@nyes",  
+                "primary65786@nyes"   
             ],
             mobileNumber: urlParams.get('m') || "8072344052",        
             payableAmount: urlParams.get('p') || "₹3329",           
